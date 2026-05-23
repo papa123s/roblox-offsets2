@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "roblox_version": "version-4b6315bf1f0a4dbb",
+  "updated": "2026-05-23T15:36:26Z",
+  "files": {
+    "offsets.json": {
+      "size": 682232,
+      "sha256": "44f8a27309752b503305f38da5f8e4dd6ccc9377be2c069d00f962c532a60646"
+    },
+    "fflags_database.json": {
+      "size": 627724,
+      "sha256": "8ca728d6b826aa571a9653978c39f7016ff2e20c687b7292cd0c259b30fe3bcd"
+    }
+  }
+}
